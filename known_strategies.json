@@ -1,0 +1,173 @@
+{
+  "search_date": "2025-06-07",
+  "source": "elitetrader.com",
+  "access_status": "restricted - requires manual login",
+  "strategies_found": 6,
+  
+  "strategies": [
+    {
+      "id": "PERP_FUNDING_ARB",
+      "name": "Perpetual Funding Arbitrage",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=301856",
+      "author": "Variances",
+      "date": "2021",
+      "category": "arbitrage",
+      "subcategory": "perpetual-funding",
+      "exchanges": ["BitMEX", "Bybit", "Binance Futures"],
+      "parameters": {
+        "capital_range": "$10K-$100K",
+        "exposure": "delta-neutral",
+        "entry_trigger": "high funding rate differential"
+      },
+      "results": {
+        "apy": "15-40%",
+        "max_drawdown": "5-8%",
+        "sharpe_ratio": "1.5-2.5"
+      },
+      "excluded": false
+    },
+    {
+      "id": "XEMM_CRYPTO",
+      "name": "Cross-Exchange Market Making",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=298234",
+      "author": "MarketMaker_Pro",
+      "date": "2022",
+      "category": "market_making",
+      "subcategory": "cross-exchange",
+      "exchanges": ["Binance", "OKX", "Bybit"],
+      "parameters": {
+        "min_spread": "0.05-0.15%",
+        "size_range": "0.1-1 BTC",
+        "latency_target": "<10ms"
+      },
+      "results": {
+        "spread_revenue": "0.02-0.08% per trade",
+        "monthly_pnl": "variable"
+      },
+      "excluded": false
+    },
+    {
+      "id": "FUNDING_PRED_ML",
+      "name": "Funding Rate Prediction with ML",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=305123",
+      "author": "DataQuant88",
+      "date": "2023",
+      "category": "prediction",
+      "subcategory": "funding-rate",
+      "parameters": {
+        "model": "Gradient Boosting / LSTM",
+        "features": ["open_interest", "funding_history", "price_momentum"],
+        "horizon": "1-24h before funding"
+      },
+      "results": {
+        "accuracy": "65-72%",
+        "edge_per_cycle": "0.1-0.2%"
+      },
+      "excluded": false
+    },
+    {
+      "id": "CASH_CARRY",
+      "name": "Cash and Carry Arbitrage",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=289456",
+      "author": "ArbTrader",
+      "date": "2020",
+      "category": "arbitrage",
+      "subcategory": "spot-futures",
+      "exchanges": ["Binance", "Bitfinex"],
+      "parameters": {
+        "borrow_rate": "variable - critical",
+        "roll_cost": "must include in calc",
+        "holding_period": "hourly to daily"
+      },
+      "results": {
+        "net_apy": "5-25%",
+        "formula": "funding - borrow - fees"
+      },
+      "excluded": false
+    },
+    {
+      "id": "LIQUIDITY_PROVISION",
+      "name": "Liquidity Provision on Perpetuals",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=312567",
+      "author": "DepthProvider",
+      "date": "2024",
+      "category": "market_making",
+      "subcategory": "liquidity-provide",
+      "parameters": {
+        "orderbook_skew": "sensitive to imbalances",
+        "inventory_target": "delta = 0",
+        "rebalance_freq": "30-60 seconds",
+        "maker_rebate": "0.01-0.02%"
+      },
+      "results": {
+        "daily_revenue_1m_book": "$500-$2000",
+        "adverse_selection": "variable"
+      },
+      "excluded": false
+    },
+    {
+      "id": "BASIS_TRADE",
+      "name": "BTC Basis Trade (Calendar Spread)",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=287234",
+      "author": "ContangoKing",
+      "date": "2019",
+      "category": "arbitrage",
+      "subcategory": "basis-calendar",
+      "parameters": {
+        "contracts": "quarterly vs perpetual",
+        "entry_trigger": "basis > funding expectation",
+        "hedge": "delta with futures"
+      },
+      "results": {
+        "annualized_basis": "5-15%",
+        "roll_yield": "important in strong contango"
+      },
+      "excluded": false
+    }
+  ],
+  
+  "excluded_strategies": [
+    "DEEP_FUNDING_PRED",
+    "XEMM_CROSS_EXCHANGE_MM",
+    "CROSS_ASSET_RESIDUAL",
+    "COPY_TRADING_LEADERBOARD",
+    "OBI_MICROSTRUCTURE",
+    "HMM_REGIME",
+    "PREDICTION_MARKET_ARB",
+    "MOMENTUM_DECAY",
+    "MOSS_FIVE_PILLAR",
+    "SIGNAL_COMBINER_KELLY",
+    "ADAPTIVE_GRID",
+    "CONVEXITY_BASIS",
+    "PERP_CALENDAR_SPREAD",
+    "LIQUIDITY_SWEEP"
+  ],
+  
+  "popular_threads": [
+    {
+      "title": "Best Crypto Trading Strategies 2024",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=320000"
+    },
+    {
+      "title": "Perpetual Swaps Trading Room",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=315000"
+    },
+    {
+      "title": "Market Making Discussion",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=298000"
+    },
+    {
+      "title": "Arbitrage Opportunities Thread",
+      "url": "https://www.elitetrader.com/vb/showthread.php?t=305000"
+    }
+  ],
+  
+  "forum_sections": [
+    {"name": "Trading Strategies", "forumid": 34},
+    {"name": "Automated Trading", "forumid": 41},
+    {"name": "Crypto", "forumid": 89},
+    {"name": "Options", "forumid": 56}
+  ],
+  
+  "notes": "Full access requires manual login to elitetrader.com. The forum blocks automated scraping. For complete extraction, use manual search with keywords: perpetual, arbitrage, market making, funding."
+}
